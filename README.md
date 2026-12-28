@@ -1,9 +1,3 @@
-Satya-prakash3 / README.md
-
-Light
-Preview
-Copy Markdown
-
 <p align="center">
   <img src="./profile/hyderabad.png" width="100%" alt="Satyaprakash Sethy — Backend Engineer. Charminar at sunset in Hyderabad." />
 </p>
