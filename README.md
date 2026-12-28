@@ -1,102 +1,38 @@
+Satya-prakash3 / README.md
+
+Light
+Preview
+Copy Markdown
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:000000,100:6a00ff&text=Satyaprakash%20Sethy&fontColor=ffffff&fontSize=60&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Cybersecurity&descAlignY=60&descAlign=50" />
+  <img src="./profile/hyderabad.png" width="100%" alt="Satyaprakash Sethy — Backend Engineer. Charminar at sunset in Hyderabad." />
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/satyaprakashsethy/"><img src="./profile/linkedin.svg" alt="LinkedIn" height="34" /></a>
+  <a href="mailto:satyaprakashsethy905@gmail.com"><img src="./profile/email.svg" alt="Email me" height="34" /></a>
+  <a href="https://tryhackme.com/p/LeviathanXhunter"><img src="./profile/tryhackme.svg" alt="TryHackMe" height="34" /></a>
+  <a href="https://www.kaggle.com/satyaprakashsethy"><img src="./profile/kaggle.svg" alt="Kaggle" height="34" /></a>
+  <a href="https://twitter.com/I_am_satya3"><img src="./profile/x.svg" alt="X (Twitter)" height="34" /></a>
+</p>
 
-<div align="center">
+I’m a **Project Engineer at C-DAC Hyderabad**. I build Python APIs with a focus on security and reliability under load.
 
-### <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&pause=1000&color=0b7560&center=true&vCenter=true&width=600&lines=Hello%2C+World!+I'm+Satyaprakash;Backend+Engineer%20(FASTAPI%2C%20Python);Cybersecurity+%7C+JWT+%7C+OAuth2+%7C+Key+Rotation;Building+secure+backends+one+endpoint+at+a+time" />
+- **Single sign-on** — I maintain the Keycloak service that lets people use one login across **10+ products**.
+- **Live events** — I run the APIs for registration, virtual labs, and certification. During one event, our platform handled **about 8,000 concurrent users**.
 
-</div>
+## <img src="./profile/terminal.svg" width="27" alt="" /> My stack
 
----
+**Backend** &nbsp; `Python` `Django REST Framework` `FastAPI` `Flask` `Celery`<br />
+**Identity & security** &nbsp; `Keycloak` `OAuth 2.0` `OpenID Connect` `JWT` `RBAC` `Key rotation`<br />
+**Data** &nbsp; `PostgreSQL` `MySQL` `Redis` `MongoDB`<br />
+**Infrastructure** &nbsp; `Linux` `Docker` `Kubernetes` `Bash` `Git`<br />
+**Frontend** &nbsp; `TypeScript` `JavaScript` `Next.js`
 
-## 📫 Connect with me
+## <img src="./profile/folder.svg" width="27" alt="" /> Side projects
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/satyaprakashsethy/" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:satyaprakashsethy905@gmail.com" title="Email"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://tryhackme.com/p/LeviathanXhunter" title="TryHackMe Profile"><img width="42" src="https://tryhackme.com/img/favicon.png"/></a>
-  <a href="https://twitter.com/I_am_satya3" title="Twitter"><img src="https://img.shields.io/badge/Twitter-00ACEE?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://www.kaggle.com/satyaprakashsethy" title="Kaggle Profile"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
-</div>
+**[CodeSandbox ↗](https://github.com/Satya-prakash3/CodeSandbox)** — A Django and Next.js project I’m building to let anyone share a code snippet without an account. I’m adding security scans for signed-in users.
 
----
+**Little Postman** — A puzzle game I built with Phaser and TypeScript. Collect all three inks and deliver the letter without stepping on the same tile twice.
 
-## 👤 About Me
-
-- Project Engineer @ **C-DAC Hyderabad**
-- Backend developer working with Python, Django, FastAPI, JWT, OAuth2, Redis  
-- Interested in system security, cryptography, secure API design
-- Currently Working on <a href="https://github.com/Satya-prakash3/CodeSandbox"> **CodeSandbox** </a>
-
----
-
-# 🛠️ Skills
-
-<div align="center">
-
-### 🚀 Programming Languages  
-<a href="#" title="Python"><img src="https://skillicons.dev/icons?i=python" width="50px"/></a>
-<a href="#" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="50px"/></a>
-<a href="#" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="50px"/></a>
-<a href="#" title="Bash"><img src="https://skillicons.dev/icons?i=bash" width="50px"/></a>
-
-### ⚙️ Backend Frameworks  
-<a href="#" title="FastAPI"><img src="https://skillicons.dev/icons?i=fastapi" width="50px"/></a>
-<a href="#" title="Django"><img src="https://skillicons.dev/icons?i=django" width="50px"/></a>
-<a href="#" title="Flask"><img src="https://skillicons.dev/icons?i=flask" width="50px"/></a>
-
-### 🗄️ Databases & Storage  
-<a href="#" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb" width="50px"/></a>
-<a href="#" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" width="50px"/></a>
-<a href="#" title="Redis"><img src="https://skillicons.dev/icons?i=redis" width="50px"/></a>
-
-### 🔐 Cybersecurity & API Security  
-<a href="#" title="JWT Authentication"><img src="https://static.cdnlogo.com/logos/j/20/jwt.svg" width="50px"/></a>
-<a href="#" title="OAuth2 / OIDC"><img src="https://oauth.net//images/oauth-logo-square.png" width="50px"/></a>
-<a href="#" title="Cryptography (RSA, AES)"><img src="https://img.icons8.com/?size=512&id=13319&format=png&color=00f7e7" width="50px"/></a>
-<a href="#" title="Key Rotation"><img src="https://img.icons8.com/?size=512&id=98968&format=png&color=00f7e7" width="50px"/></a>
-<a href="#" title="Linux Hardening"><img src="https://skillicons.dev/icons?i=linux" width="50px"/></a>
-<a href="#" title="API Security / OWASP"><img src="https://img.icons8.com/?size=512&id=104423&format=png&color=00f7e7" width="50px"/></a>
-
-### 🧰 Tools & DevOps  
-<a href="#" title="Docker"><img src="https://skillicons.dev/icons?i=docker" width="50px"/></a>
-<a href="#" title="Git"><img src="https://skillicons.dev/icons?i=git" width="50px"/></a>
-<a href="#" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="50px"/></a>
-<a href="#" title="Postman"><img src="https://skillicons.dev/icons?i=postman" width="50px"/></a>
-
-</div>
-
----
-
-## 🏆 Achievements & Profiles
-
-- Active on **TryHackMe**, focusing on cybersecurity fundamentals  
-- Kaggle learner exploring datasets, ML basics & Python workflows  
-- Cybersecurity specialization
-- Created multiple backend projects using secure token flows, key rotation, and Redis-based session systems
-
----
-
-## 🏆 Trophies & Stats
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Satya-prakash3&theme=matrix&no-frame=true&row=1&column=6" />
-
-<img src="https://github-readme-stats.vercel.app/api?username=Satya-prakash3&show_icons=true&theme=radical" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Satya-prakash3&theme=radical" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Satya-prakash3&layout=compact&theme=radical" />
-
-### 👁️ Visitor Counter  
-<img src="https://komarev.com/ghpvc/?username=Satya-prakash3&color=blueviolet&style=for-the-badge" />
-
-</div>
-
----
-
-![snake gif](https://github.com/Satya-prakash3/Satya-prakash3/blob/output/github-snake.svg)
-
+<img src="./profile/delivery.svg" width="100%" alt="A tiny postman rides through Hyderabad at dusk to deliver a letter." />
+Local preview · To display the artwork on GitHub, keep the profile folder beside README.md in the repository root.
