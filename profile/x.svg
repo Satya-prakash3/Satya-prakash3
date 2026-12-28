@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="34" viewBox="0 0 92 34" role="img" aria-label="Twitter">
+  <rect x=".5" y=".5" width="91" height="33" rx="7" fill="#17152d" stroke="#49416b"/>
+  <g transform="translate(11 7)" fill="#e0d6ff" color="#e0d6ff"><path d="M1 2h5.4L19 18h-5.4zM4 3.5l10.4 13H16l-10.4-13z" fill-rule="evenodd"/><path d="m1.1 18 7.7-8.9 1 1.2L3.2 18zM10 9l6-7h2.2l-7.1 8.3z"/></g>
+  <text x="59.5" y="22" text-anchor="middle" font-weight="600" font-size="13" fill="#fff9f2" font-family="Arial, Helvetica, sans-serif">Twitter</text>
+</svg>
