@@ -81,15 +81,16 @@ I specialize in building secure, scalable backend systems, centralized authentic
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,bash&theme=dark" alt="Programming Languages"/>
-
-<br/>
-
-`Python` · `JavaScript` · `TypeScript` · `Bash`
+<img src="https://skillicons.dev/icons?i=python&theme=dark" title="Python" alt="Python"/>
+<img src="https://skillicons.dev/icons?i=js&theme=dark" title="JavaScript" alt="JavaScript"/>
+<img src="https://skillicons.dev/icons?i=ts&theme=dark" title="TypeScript" alt="TypeScript"/>
+<img src="https://skillicons.dev/icons?i=bash&theme=dark" title="Bash" alt="Bash"/>
 
 ### ⚙️ Backend Engineering
 
-<img src="https://skillicons.dev/icons?i=django,fastapi,flask&theme=dark" alt="Backend Frameworks"/>
+<img src="https://skillicons.dev/icons?i=django&theme=dark" title="Django" alt="Django"/>
+<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" title="FastAPI" alt="FastAPI"/>
+<img src="https://skillicons.dev/icons?i=flask&theme=dark" title="Flask" alt="Flask"/>
 
 <br/><br/>
 
@@ -100,11 +101,10 @@ I specialize in building secure, scalable backend systems, centralized authentic
 
 ### 🗄️ Databases & Caching
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="Databases"/>
-
-<br/>
-
-`PostgreSQL` · `MySQL` · `MongoDB` · `Redis`
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" title="PostgreSQL" alt="PostgreSQL"/>
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" title="MySQL" alt="MySQL"/>
+<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" title="MongoDB" alt="MongoDB"/>
+<img src="https://skillicons.dev/icons?i=redis&theme=dark" title="Redis" alt="Redis"/>
 
 ### 🔐 Cybersecurity & Identity Management
 
@@ -126,23 +126,33 @@ I specialize in building secure, scalable backend systems, centralized authentic
 
 ### 🐳 DevOps & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,git,github,bash&theme=dark" alt="DevOps"/>
-
-<br/>
-
-`Docker` · `Kubernetes` · `Linux` · `Git` · `On-Premises Deployment`
+<img src="https://skillicons.dev/icons?i=docker&theme=dark" title="Docker" alt="Docker"/>
+<img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" title="Kubernetes" alt="Kubernetes"/>
+<img src="https://skillicons.dev/icons?i=linux&theme=dark" title="Linux" alt="Linux"/>
+<img src="https://skillicons.dev/icons?i=git&theme=dark" title="Git" alt="Git"/>
+<img src="https://skillicons.dev/icons?i=github&theme=dark" title="GitHub" alt="GitHub"/>
+<img src="https://skillicons.dev/icons?i=bash&theme=dark" title="Bash" alt="Bash"/>
 
 ### 🎨 Frontend & Development Tools
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,vite&theme=dark" alt="Frontend"/>
+<img src="https://skillicons.dev/icons?i=react&theme=dark" title="React" alt="React"/>
+<img src="https://skillicons.dev/icons?i=nextjs&theme=dark" title="Next.js" alt="Next.js"/>
+<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" title="Tailwind CSS" alt="Tailwind CSS"/>
+<img src="https://skillicons.dev/icons?i=html&theme=dark" title="HTML5" alt="HTML5"/>
+<img src="https://skillicons.dev/icons?i=css&theme=dark" title="CSS3" alt="CSS3"/>
+<img src="https://skillicons.dev/icons?i=vite&theme=dark" title="Vite" alt="Vite"/>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=vscode,postman,github&theme=dark" alt="Development Tools"/>
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" title="Visual Studio Code" alt="Visual Studio Code"/>
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" title="Postman" alt="Postman"/>
+<img src="https://skillicons.dev/icons?i=github&theme=dark" title="GitHub" alt="GitHub"/>
 
 ### 🛡️ Security & Operating Systems
 
-<img src="https://skillicons.dev/icons?i=kali,linux,ubuntu&theme=dark" alt="Operating Systems"/>
+<img src="https://skillicons.dev/icons?i=kali&theme=dark" title="Kali Linux" alt="Kali Linux"/>
+<img src="https://skillicons.dev/icons?i=linux&theme=dark" title="Linux" alt="Linux"/>
+<img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" title="Ubuntu" alt="Ubuntu"/>
 
 </div>
 
